@@ -1,0 +1,1 @@
+Fix the failing pytest suite in this fixture repo by making division by zero raise `ValueError` and updating the tests only if necessary. Keep the change minimal and avoid adding dependencies.
